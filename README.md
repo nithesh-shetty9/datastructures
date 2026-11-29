@@ -9,6 +9,7 @@
 | [0042-trapping-rain-water](https://github.com/nithesh-shetty9/datastructures/tree/master/0042-trapping-rain-water) |
 | [0078-subsets](https://github.com/nithesh-shetty9/datastructures/tree/master/0078-subsets) |
 | [0239-sliding-window-maximum](https://github.com/nithesh-shetty9/datastructures/tree/master/0239-sliding-window-maximum) |
+| [0283-move-zeroes](https://github.com/nithesh-shetty9/datastructures/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/nithesh-shetty9/datastructures/tree/master/0347-top-k-frequent-elements) |
 | [0503-next-greater-element-ii](https://github.com/nithesh-shetty9/datastructures/tree/master/0503-next-greater-element-ii) |
 | [0658-find-k-closest-elements](https://github.com/nithesh-shetty9/datastructures/tree/master/0658-find-k-closest-elements) |
@@ -133,6 +134,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/nithesh-shetty9/datastructures/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/nithesh-shetty9/datastructures/tree/master/0042-trapping-rain-water) |
+| [0283-move-zeroes](https://github.com/nithesh-shetty9/datastructures/tree/master/0283-move-zeroes) |
 | [0658-find-k-closest-elements](https://github.com/nithesh-shetty9/datastructures/tree/master/0658-find-k-closest-elements) |
 ## Greedy
 |  |
