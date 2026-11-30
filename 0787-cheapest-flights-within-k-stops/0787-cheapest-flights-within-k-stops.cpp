@@ -1,33 +1,38 @@
 class Solution {
 public:
     int findCheapestPrice(int n, vector<vector<int>>& flights, int src, int dst, int k) {
-         vector<vector<pair<int,int>>>adj(n);
-         for(int i=0;i<flights.size();i++)
-         {
-            adj[flights[i][0]].push_back({flights[i][1],
-            flights[i][2]});
-         }
-         vector<int>dist(n,INT_MAX);
+        vector<vector<pair<int,int>>>adj(n);
+        for(int i=0;i<flights.size();i++)
+        {
+            int u=flights[i][0];
+            int v=flights[i][1];
+            int cost=flights[i][2];
+            adj[u].push_back({v,cost});
+        }
 
-         queue<pair<int,pair<int,int>>>q;
-         dist[src]=0;
-         q.push({src,{0,0}});
-         k=k+1;
-         while(!q.empty())
-         {
-            int curr=q.front().first;
-            int d=q.front().second.first;
-            int stops=q.front().second.second;
-            q.pop();
-            for(auto it:adj[curr])
+        queue<pair<int,pair<int,int>>>pq;
+        pq.push({0,{0,src}});
+        vector<int>price(n,INT_MAX);
+        price[src]=0;
+        k=k+1;
+        while(!pq.empty())
+        {
+            int cost_u=pq.front().first;
+            int steps_u=pq.front().second.first;
+            int u=pq.front().second.second;
+            pq.pop();
+            for(auto it:adj[u])
             {
-                if(stops+1<=k&&d+it.second<dist[it.first])
+                int v=it.first;
+                int cost_v=it.second;
+                if(steps_u+1>k)continue;
+                if(cost_u+cost_v<price[v])
                 {
-                    dist[it.first]=d+it.second;
-                    q.push({it.first,{dist[it.first],stops+1}});
+                    price[v]=cost_u+cost_v;
+                    pq.push({price[v],{steps_u+1,v}});
                 }
             }
-         }
-         return dist[dst]==INT_MAX?-1:dist[dst];
+        }
+           return price[dst]==INT_MAX?-1:price[dst];
     }
 };
