@@ -2,9 +2,12 @@ class Solution {
     
 public:
      typedef long long ll;
-     ll ab,bc,ac,abc;
      ll countugly(ll n,ll a,ll b,ll c)
      {
+        ll ab = lcm(1LL*a,1LL*b);
+        ll bc = lcm(1LL*b,1LL*c);
+        ll ac = lcm(1LL*a,1LL*c);
+        ll abc = lcm(1LL*ab,1LL*c);
         ll count=0;
         count=n/a+n/b+n/c;
         count-=n/ab;
@@ -14,10 +17,6 @@ public:
         return count;
      }
     int nthUglyNumber(int n, int a, int b, int c) {
-        ab = lcm(1LL*a,1LL*b);
-        bc = lcm(1LL*b,1LL*c);
-        ac = lcm(1LL*a,1LL*c);
-        abc = lcm(1LL*ab,1LL*c);
         ll l=1;
         ll r=2*1e9;
         ll result=2*1e9;
