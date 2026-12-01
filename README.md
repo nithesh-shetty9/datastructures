@@ -221,6 +221,7 @@
 | ------- |
 | [0658-find-k-closest-elements](https://github.com/nithesh-shetty9/datastructures/tree/master/0658-find-k-closest-elements) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/nithesh-shetty9/datastructures/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1201-ugly-number-iii](https://github.com/nithesh-shetty9/datastructures/tree/master/1201-ugly-number-iii) |
 ## Counting
 |  |
 | ------- |
@@ -230,6 +231,7 @@
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/nithesh-shetty9/datastructures/tree/master/0973-k-closest-points-to-origin) |
+| [1201-ugly-number-iii](https://github.com/nithesh-shetty9/datastructures/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/nithesh-shetty9/datastructures/tree/master/1352-product-of-the-last-k-numbers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nithesh-shetty9/datastructures/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Sorting
@@ -260,6 +262,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/nithesh-shetty9/datastructures/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nithesh-shetty9/datastructures/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Geometry
 |  |
@@ -273,4 +276,24 @@
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/nithesh-shetty9/datastructures/tree/master/0787-cheapest-flights-within-k-stops) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/nithesh-shetty9/datastructures/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/nithesh-shetty9/datastructures/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/nithesh-shetty9/datastructures/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/nithesh-shetty9/datastructures/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/nithesh-shetty9/datastructures/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
