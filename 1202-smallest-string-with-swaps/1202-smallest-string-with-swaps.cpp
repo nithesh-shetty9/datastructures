@@ -36,7 +36,7 @@ class Disjoin{
         else
         {
             rank[parent_u]++;
-            parent[parent_v]=parent[u];
+            parent[parent_v]=parent_u;
         }
     }
 };
