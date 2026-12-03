@@ -1,66 +1,71 @@
-
 class Solution {
 public:
-    vector<int> parent, sz;
-
-    int find(int x) {
-        if(parent[x] == x)
-            return x;
-
-        return parent[x] = find(parent[x]);
-    }
-
-    void unite(int u, int v) {
-        u = find(u);
-        v = find(v);
-
-        if(u == v) return;
-
-        if(sz[u] < sz[v])
-            swap(u, v);
-
-        parent[v] = u;
-        sz[u] += sz[v];
-    }
-
-    string smallestStringWithSwaps(string s,
-                                    vector<vector<int>>& pairs) {
-
-        int n = s.size();
-
+class Disjoin{
+    public:
+    vector<int>parent;
+    vector<int>rank;
+    Disjoin(int n){
         parent.resize(n);
-        sz.assign(n, 1);
-
-        for(int i = 0; i < n; i++)
-            parent[i] = i;
-
-        // Step 1: Build connected components
-        for(auto &p : pairs) {
-            unite(p[0], p[1]);
+        rank.resize(n,0);
+    for(int i=0;i<parent.size();i++)
+    {
+        parent[i]=i;
+    }
+    }
+    int find(int node)
+    {
+        if(node==parent[node])
+        {
+            return node;
         }
-
-        // Step 2: Group characters by component
-        unordered_map<int, vector<char>> mp;
-
-        for(int i = 0; i < n; i++) {
-            int root = find(i);
-            mp[root].push_back(s[i]);
+        return parent[node]=find(parent[node]);
+    }
+    void dsu_rank(int u,int v)
+    {
+        int parent_u=find(u);
+        int parent_v=find(v);
+        if(parent_u==parent_v)return;
+        if(rank[parent_u]<rank[parent_v])
+        {
+            parent[parent_u]=parent_v;
         }
-
-        // Step 3: Sort characters in each component
-        for(auto &it : mp) {
-            sort(it.second.begin(), it.second.end(),
-                 greater<char>());
+        else if(rank[parent_u]>rank[parent_v])
+        {
+            parent[parent_v]=parent_u;
         }
-
-        // Step 4: Construct smallest string
-        for(int i = 0; i < n; i++) {
-            int root = find(i);
-
-            s[i] = mp[root].back();
-            mp[root].pop_back();
+        else
+        {
+            rank[parent_u]++;
+            parent[parent_v]=parent[u];
         }
-
-        return s;
+    }
+};
+    string smallestStringWithSwaps(string s, vector<vector<int>>& pairs) {
+          int n=s.length();
+          Disjoin ds(n);
+          for(auto &it:pairs)
+          {
+            ds.dsu_rank(it[0],it[1]);
+          }
+          unordered_map<int,vector<int>>mpp;
+          for(int i=0;i<n;i++)
+          {
+            int parent=ds.find(i);
+            mpp[parent].push_back(i);
+          }
+          for(auto it:mpp)
+          {
+            string ans="";
+            for(int idx:it.second)
+            {
+                ans+=s[idx];
+            }
+            sort(ans.begin(),ans.end());
+            for(int i=0;i<it.second.size();i++)
+            {
+                s[it.second[i]]=ans[i];
+            }
+          }
+          return s;
     }
 };
