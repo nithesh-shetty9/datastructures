@@ -65,6 +65,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/nithesh-shetty9/datastructures/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/nithesh-shetty9/datastructures/tree/master/0042-trapping-rain-water) |
+| [0070-climbing-stairs](https://github.com/nithesh-shetty9/datastructures/tree/master/0070-climbing-stairs) |
 | [0131-palindrome-partitioning](https://github.com/nithesh-shetty9/datastructures/tree/master/0131-palindrome-partitioning) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/nithesh-shetty9/datastructures/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Tree
@@ -254,6 +255,7 @@
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/nithesh-shetty9/datastructures/tree/master/0070-climbing-stairs) |
 | [0973-k-closest-points-to-origin](https://github.com/nithesh-shetty9/datastructures/tree/master/0973-k-closest-points-to-origin) |
 | [1201-ugly-number-iii](https://github.com/nithesh-shetty9/datastructures/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/nithesh-shetty9/datastructures/tree/master/1352-product-of-the-last-k-numbers) |
@@ -343,4 +345,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/nithesh-shetty9/datastructures/tree/master/2097-valid-arrangement-of-pairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/nithesh-shetty9/datastructures/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
