@@ -91,6 +91,7 @@
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/nithesh-shetty9/datastructures/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1202-smallest-string-with-swaps](https://github.com/nithesh-shetty9/datastructures/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nithesh-shetty9/datastructures/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/nithesh-shetty9/datastructures/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/nithesh-shetty9/datastructures/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Breadth-First Search
 |  |
@@ -102,6 +103,7 @@
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/nithesh-shetty9/datastructures/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/nithesh-shetty9/datastructures/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nithesh-shetty9/datastructures/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/nithesh-shetty9/datastructures/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/nithesh-shetty9/datastructures/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Binary Tree
 |  |
@@ -140,6 +142,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/nithesh-shetty9/datastructures/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/nithesh-shetty9/datastructures/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nithesh-shetty9/datastructures/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/nithesh-shetty9/datastructures/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Bipartite Graph
 |  |
 | ------- |
@@ -315,8 +318,10 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nithesh-shetty9/datastructures/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/nithesh-shetty9/datastructures/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nithesh-shetty9/datastructures/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/nithesh-shetty9/datastructures/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 <!---LeetCode Topics End-->
