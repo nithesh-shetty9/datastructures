@@ -23,6 +23,7 @@
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/nithesh-shetty9/datastructures/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/nithesh-shetty9/datastructures/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/nithesh-shetty9/datastructures/tree/master/1636-sort-array-by-increasing-frequency) |
+| [2097-valid-arrangement-of-pairs](https://github.com/nithesh-shetty9/datastructures/tree/master/2097-valid-arrangement-of-pairs) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nithesh-shetty9/datastructures/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Backtracking
 |  |
@@ -91,6 +92,7 @@
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/nithesh-shetty9/datastructures/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1202-smallest-string-with-swaps](https://github.com/nithesh-shetty9/datastructures/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nithesh-shetty9/datastructures/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/nithesh-shetty9/datastructures/tree/master/2097-valid-arrangement-of-pairs) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/nithesh-shetty9/datastructures/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/nithesh-shetty9/datastructures/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2685-count-the-number-of-complete-components](https://github.com/nithesh-shetty9/datastructures/tree/master/2685-count-the-number-of-complete-components) |
@@ -145,6 +147,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/nithesh-shetty9/datastructures/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/nithesh-shetty9/datastructures/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nithesh-shetty9/datastructures/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/nithesh-shetty9/datastructures/tree/master/2097-valid-arrangement-of-pairs) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/nithesh-shetty9/datastructures/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2685-count-the-number-of-complete-components](https://github.com/nithesh-shetty9/datastructures/tree/master/2685-count-the-number-of-complete-components) |
 ## Bipartite Graph
@@ -328,4 +331,16 @@
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nithesh-shetty9/datastructures/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/nithesh-shetty9/datastructures/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/nithesh-shetty9/datastructures/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/nithesh-shetty9/datastructures/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/nithesh-shetty9/datastructures/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
