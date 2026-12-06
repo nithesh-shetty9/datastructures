@@ -93,6 +93,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nithesh-shetty9/datastructures/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/nithesh-shetty9/datastructures/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/nithesh-shetty9/datastructures/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [2685-count-the-number-of-complete-components](https://github.com/nithesh-shetty9/datastructures/tree/master/2685-count-the-number-of-complete-components) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -105,6 +106,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nithesh-shetty9/datastructures/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/nithesh-shetty9/datastructures/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/nithesh-shetty9/datastructures/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [2685-count-the-number-of-complete-components](https://github.com/nithesh-shetty9/datastructures/tree/master/2685-count-the-number-of-complete-components) |
 ## Binary Tree
 |  |
 | ------- |
@@ -135,6 +137,7 @@
 | [0547-number-of-provinces](https://github.com/nithesh-shetty9/datastructures/tree/master/0547-number-of-provinces) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/nithesh-shetty9/datastructures/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1202-smallest-string-with-swaps](https://github.com/nithesh-shetty9/datastructures/tree/master/1202-smallest-string-with-swaps) |
+| [2685-count-the-number-of-complete-components](https://github.com/nithesh-shetty9/datastructures/tree/master/2685-count-the-number-of-complete-components) |
 ## Graph Theory
 |  |
 | ------- |
@@ -143,6 +146,7 @@
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/nithesh-shetty9/datastructures/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nithesh-shetty9/datastructures/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/nithesh-shetty9/datastructures/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
+| [2685-count-the-number-of-complete-components](https://github.com/nithesh-shetty9/datastructures/tree/master/2685-count-the-number-of-complete-components) |
 ## Bipartite Graph
 |  |
 | ------- |
