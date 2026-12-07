@@ -58,6 +58,7 @@
 | [0131-palindrome-partitioning](https://github.com/nithesh-shetty9/datastructures/tree/master/0131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/nithesh-shetty9/datastructures/tree/master/0257-binary-tree-paths) |
 | [1202-smallest-string-with-swaps](https://github.com/nithesh-shetty9/datastructures/tree/master/1202-smallest-string-with-swaps) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nithesh-shetty9/datastructures/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/nithesh-shetty9/datastructures/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nithesh-shetty9/datastructures/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
@@ -68,6 +69,7 @@
 | [0070-climbing-stairs](https://github.com/nithesh-shetty9/datastructures/tree/master/0070-climbing-stairs) |
 | [0131-palindrome-partitioning](https://github.com/nithesh-shetty9/datastructures/tree/master/0131-palindrome-partitioning) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/nithesh-shetty9/datastructures/tree/master/0787-cheapest-flights-within-k-stops) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nithesh-shetty9/datastructures/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Tree
 |  |
 | ------- |
@@ -167,6 +169,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/nithesh-shetty9/datastructures/tree/master/0011-container-with-most-water) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nithesh-shetty9/datastructures/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Stack
 |  |
 | ------- |
