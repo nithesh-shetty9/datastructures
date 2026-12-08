@@ -24,6 +24,7 @@
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/nithesh-shetty9/datastructures/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/nithesh-shetty9/datastructures/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2097-valid-arrangement-of-pairs](https://github.com/nithesh-shetty9/datastructures/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/nithesh-shetty9/datastructures/tree/master/2256-minimum-average-difference) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nithesh-shetty9/datastructures/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Backtracking
 |  |
@@ -236,6 +237,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/nithesh-shetty9/datastructures/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1352-product-of-the-last-k-numbers](https://github.com/nithesh-shetty9/datastructures/tree/master/1352-product-of-the-last-k-numbers) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/nithesh-shetty9/datastructures/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [2256-minimum-average-difference](https://github.com/nithesh-shetty9/datastructures/tree/master/2256-minimum-average-difference) |
 ## Bracket Sequences
 |  |
 | ------- |
