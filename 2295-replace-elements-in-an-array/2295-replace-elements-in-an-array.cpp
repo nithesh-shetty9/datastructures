@@ -12,6 +12,7 @@ public:
             int v=operations[i][1];
             int idx=mpp[u];
             nums[idx]=v;
+            mpp.erase(u);
             mpp[v]=idx;
         }
         return nums;
