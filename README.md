@@ -114,6 +114,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nithesh-shetty9/datastructures/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/nithesh-shetty9/datastructures/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/nithesh-shetty9/datastructures/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [2608-shortest-cycle-in-a-graph](https://github.com/nithesh-shetty9/datastructures/tree/master/2608-shortest-cycle-in-a-graph) |
 | [2685-count-the-number-of-complete-components](https://github.com/nithesh-shetty9/datastructures/tree/master/2685-count-the-number-of-complete-components) |
 ## Binary Tree
 |  |
@@ -155,6 +156,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nithesh-shetty9/datastructures/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/nithesh-shetty9/datastructures/tree/master/2097-valid-arrangement-of-pairs) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/nithesh-shetty9/datastructures/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
+| [2608-shortest-cycle-in-a-graph](https://github.com/nithesh-shetty9/datastructures/tree/master/2608-shortest-cycle-in-a-graph) |
 | [2685-count-the-number-of-complete-components](https://github.com/nithesh-shetty9/datastructures/tree/master/2685-count-the-number-of-complete-components) |
 ## Bipartite Graph
 |  |
