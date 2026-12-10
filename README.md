@@ -26,6 +26,7 @@
 | [2097-valid-arrangement-of-pairs](https://github.com/nithesh-shetty9/datastructures/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/nithesh-shetty9/datastructures/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/nithesh-shetty9/datastructures/tree/master/2295-replace-elements-in-an-array) |
+| [2301-match-substring-after-replacement](https://github.com/nithesh-shetty9/datastructures/tree/master/2301-match-substring-after-replacement) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/nithesh-shetty9/datastructures/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Backtracking
 |  |
@@ -52,6 +53,7 @@
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/nithesh-shetty9/datastructures/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/nithesh-shetty9/datastructures/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2295-replace-elements-in-an-array](https://github.com/nithesh-shetty9/datastructures/tree/master/2295-replace-elements-in-an-array) |
+| [2301-match-substring-after-replacement](https://github.com/nithesh-shetty9/datastructures/tree/master/2301-match-substring-after-replacement) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/nithesh-shetty9/datastructures/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## String
 |  |
@@ -62,6 +64,7 @@
 | [0257-binary-tree-paths](https://github.com/nithesh-shetty9/datastructures/tree/master/0257-binary-tree-paths) |
 | [1202-smallest-string-with-swaps](https://github.com/nithesh-shetty9/datastructures/tree/master/1202-smallest-string-with-swaps) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nithesh-shetty9/datastructures/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/nithesh-shetty9/datastructures/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/nithesh-shetty9/datastructures/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nithesh-shetty9/datastructures/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
@@ -359,4 +362,8 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/nithesh-shetty9/datastructures/tree/master/0070-climbing-stairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/nithesh-shetty9/datastructures/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
