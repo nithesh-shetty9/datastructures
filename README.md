@@ -67,6 +67,7 @@
 | [2301-match-substring-after-replacement](https://github.com/nithesh-shetty9/datastructures/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/nithesh-shetty9/datastructures/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nithesh-shetty9/datastructures/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/nithesh-shetty9/datastructures/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -173,6 +174,7 @@
 | [0283-move-zeroes](https://github.com/nithesh-shetty9/datastructures/tree/master/0283-move-zeroes) |
 | [0658-find-k-closest-elements](https://github.com/nithesh-shetty9/datastructures/tree/master/0658-find-k-closest-elements) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nithesh-shetty9/datastructures/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/nithesh-shetty9/datastructures/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
