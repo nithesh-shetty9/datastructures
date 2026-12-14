@@ -23,6 +23,7 @@
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/nithesh-shetty9/datastructures/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1497-check-if-array-pairs-are-divisible-by-k](https://github.com/nithesh-shetty9/datastructures/tree/master/1497-check-if-array-pairs-are-divisible-by-k) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/nithesh-shetty9/datastructures/tree/master/1636-sort-array-by-increasing-frequency) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/nithesh-shetty9/datastructures/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/nithesh-shetty9/datastructures/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/nithesh-shetty9/datastructures/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/nithesh-shetty9/datastructures/tree/master/2295-replace-elements-in-an-array) |
@@ -79,6 +80,7 @@
 | [0131-palindrome-partitioning](https://github.com/nithesh-shetty9/datastructures/tree/master/0131-palindrome-partitioning) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/nithesh-shetty9/datastructures/tree/master/0787-cheapest-flights-within-k-stops) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/nithesh-shetty9/datastructures/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/nithesh-shetty9/datastructures/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Tree
 |  |
 | ------- |
@@ -373,4 +375,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/nithesh-shetty9/datastructures/tree/master/2301-match-substring-after-replacement) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/nithesh-shetty9/datastructures/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
