@@ -1,53 +1,39 @@
 class Solution {
-    
 public:
-     typedef long long ll;
-     ll countugly(ll n,ll a,ll b,ll c)
-     {
-        ll ab = lcm(1LL*a,1LL*b);
-        ll bc = lcm(1LL*b,1LL*c);
-        ll ac = lcm(1LL*a,1LL*c);
-        ll abc = lcm(1LL*ab,1LL*c);
-        ll count=0;
-        count=n/a+n/b+n/c;
-        count-=n/ab;
-        count-=n/bc;
-        count-=n/ac;
-        count+=n/abc;
-        return count;
-     }
+long long ab,ac,bc,abc;
+long long solve(long long a, long long b, long long c,long long n)
+{
+    long long cnt=0;
+    cnt+=n/a;
+    cnt+=n/b;
+    cnt+=n/c;
+    cnt-=n/ab;
+    cnt-=n/ac;
+    cnt-=n/bc;
+    cnt+=n/abc;
+    return cnt;
+}
     int nthUglyNumber(int n, int a, int b, int c) {
-        ll l=1;
-        ll r=2*1e9;
-        ll result=2*1e9;
-        while(l<=r)
+        ab=lcm(1ll*a,b);
+        ac=lcm(1ll*a,c);
+        bc=lcm(1ll*b,c);
+        abc=lcm(1ll*ab,c);
+        long long  low=1;
+        long long  high=2e9;
+        long long ans=-1;
+        while(low<=high)
         {
-            ll  mid=l+(r-l)/2;
-            ll  count=countugly(mid,a,b,c);
-             if(count<n)
+            long long mid=low+(high-low)/2;
+            if(solve(a,b,c,mid)>=n)
             {
-                l=mid+1;
+                ans=mid;
+                high=mid-1;
             }
             else
             {
-                result=mid;
-                r=mid-1;
+                low=mid+1;
             }
         }
-        return result;
+        return ans;
     }
-
-//need a way to figure ou no of elements below n... using bs i guess
-
-    //  long long cnt=0;
-    //     for(long long i=1;cnt!=n;i++)
-    //     {
-    //        long long temp=i;
-    //         if(temp%a==0||temp%b==0||temp%c==0)
-    //         {
-    //             cnt++;
-    //         }
-    //         if(cnt==n)return i;
-    //     }
-    //     return -1;
 };
